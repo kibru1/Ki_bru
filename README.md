@@ -49,11 +49,35 @@
 
 ---
 
-## 📂 Featured Projects
+<h2>📂 Featured Projects</h2>
 
-- [Ki_bru](https://github.com/kibru1/Ki_bru)
-- [IFA Barnootaa Heritage Film](https://github.com/kibru1/ifa-barnootaa-heritage-film)
-- [Lumen AI Evaluation](https://github.com/kibru1/Lumen-AI-Evaluation)
+<table>
+<tr>
+<td width="50%">
+<h3>📊 Ki_bru</h3>
+<p>Personal projects and software development.</p>
+<a href="https://github.com/kibru1/Ki_bru">View Repository →</a>
+</td>
+<td width="50%">
+<h3>🎬 IFA Barnootaa Heritage Film</h3>
+<p>Heritage film and digital project.</p>
+<a href="https://github.com/kibru1/ifa-barnootaa-heritage-film">View Repository →</a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3>🤖 Lumen AI Evaluation</h3>
+<p>Artificial intelligence evaluation project.</p>
+<a href="https://github.com/kibru1/Lumen-AI-Evaluation">View Repository →</a>
+</td>
+<td width="50%">
+<h3>🚀 More Projects</h3>
+<p>Explore my other software and data science projects.</p>
+<a href="https://github.com/kibru1?tab=repositories">Explore All →</a>
+</td>
+</tr>
+</table>
+
 
 ---
 
