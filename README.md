@@ -1,17 +1,82 @@
 
-                                              Hi 👋,Nice to see you !
-                                          Welcome to my little digital space🚀.I'M Kibru A.
-●   I’m currently, Masters degree in CSE | Data Science 
 
-●  I’m continuously building skills in diverse domains
+<h1 align="center"> I'm Kibru Alemu Terfasa 👋</h1>
 
-●   📫 How to reach me kibrualemu812@gmail.com
+<h3 align="center">
+  AI & Data Science | Machine Learning | Deep Learning
+</h3>
 
-●  📄 Know about my experiences https://www.linkedin.com/in/kibru-alemu-b59844242/
+<p align="center">
+  <a href="https://github.com/kibru1">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
+  </a>
+</p>
 
-● Languages and Tools
+---
 
- 
+## 👨‍💻 About Me
+
+- 🎓 MSc in Computer Science and Engineering (Data Science), 2025.
+- 🎓 BSc in Information Technology, 2019.
+- 🏫 IT Lecturer at Dambi Dollo University, Ethiopia.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 📊 Passionate about Data Science and Predictive Analytics.
+- 🧠 Research interests: Deep Learning, Computer Vision, and Healthcare AI.
+- 💻 Programming with Python, TensorFlow, SQL, and Java.
+- 🚀 Building intelligent solutions through AI and innovation.
+
+---
+
+## 🛠️ Skills & Technologies
+
+**Programming Languages**
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,php,js,html,css,mysql"/>
+</p>
+
+**AI & Machine Learning**
+
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn"/>
+</p>
+
+**Development Tools**
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter"/>
+</p>
+
+---
+
+## 📂 Featured Projects
+
+- [Ki_bru](https://github.com/kibru1/Ki_bru)
+- [IFA Barnootaa Heritage Film](https://github.com/kibru1/ifa-barnootaa-heritage-film)
+- [Lumen AI Evaluation](https://github.com/kibru1/Lumen-AI-Evaluation)
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=kibru1&show_icons=true&theme=tokyonight"/>
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+- GitHub: [kibru1](https://github.com/kibru1)
+- Email: YOUR_EMAIL
+
+<p align="center">
+  <b>Learning, Researching and Building Intelligent AI Solutions.</b>
+</p>
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap)
