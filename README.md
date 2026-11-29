@@ -19,8 +19,8 @@
 
 ## 👨‍💻 About Me
 
- 🎓 MSc in Computer Science and Engineering (Data Science), 2025GC.
- 🎓 BSc in Information Technology, 2019GC.
+ -🎓 MSc in Computer Science and Engineering (Data Science), 2025GC.
+ -🎓 BSc in Information Technology, 2019GC.
  🏫 IT Lecturer at Dambi Dollo University, Ethiopia.
  🤖 Interested in Artificial Intelligence and Machine Learning.
  📊 Passionate about Data Science and Predictive Analytics.
