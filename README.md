@@ -19,14 +19,14 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 MSc in Computer Science and Engineering (Data Science), 2025.
-- 🎓 BSc in Information Technology, 2019.
-- 🏫 IT Lecturer at Dambi Dollo University, Ethiopia.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 📊 Passionate about Data Science and Predictive Analytics.
-- 🧠 Research interests: Deep Learning, Computer Vision, and Healthcare AI.
-- 💻 Programming with Python, TensorFlow, SQL, and Java.
-- 🚀 Building intelligent solutions through AI and innovation.
+ 🎓 MSc in Computer Science and Engineering (Data Science), 2025GC.
+ 🎓 BSc in Information Technology, 2019GC.
+ 🏫 IT Lecturer at Dambi Dollo University, Ethiopia.
+ 🤖 Interested in Artificial Intelligence and Machine Learning.
+ 📊 Passionate about Data Science and Predictive Analytics.
+ 🧠 Research interests: Deep Learning, Computer Vision, and Healthcare AI.
+ 💻 Programming with Python, TensorFlow, SQL, and Java.
+ 🚀 Building intelligent solutions through AI and innovation.
 
 ---
 
